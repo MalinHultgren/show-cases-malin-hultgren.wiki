@@ -1,6 +1,14 @@
-# Title of my document
-## Sub-title
-Here is my documentation.
+# Example of a title
+
+## Table of contents
+* [How to add images](#images)
+* [How to add links](#links)
+
+## Good stuff
+Here is a link to [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
+## Example of a sub-title
+Here is a table.
 
 |Column 1 | Column 2 | Column 3 |
 ---| --- | ---
