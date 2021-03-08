@@ -6,4 +6,8 @@ Here is my documentation.
 ---| --- | ---
 |Column 1 text | Column 2 text | Column 3 text |
 
-![Captain America](https://cdn2.unrealengine.com/13br-candyapple-newsheader-1920x1080-369027753.jpg)
+# Images
+## Adding from internet
+![Captain America](https://upload.wikimedia.org/wikipedia/en/3/37/Captain_America_The_First_Avenger_poster.
+
+## Adding from Code
