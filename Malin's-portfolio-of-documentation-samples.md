@@ -8,6 +8,5 @@ Here is my documentation.
 
 # Images
 ## Adding from internet
-![Captain America](https://upload.wikimedia.org/wikipedia/en/3/37/Captain_America_The_First_Avenger_poster.
-
+![Captain America](https://upload.wikimedia.org/wikipedia/en/3/37/Captain_America_The_First_Avenger_poster.jpg)
 ## Adding from Code
